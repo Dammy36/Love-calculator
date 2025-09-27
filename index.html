@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Love Calculator</title>
+    <link rel="stylesheet" href="love.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <section class="h-screen flex items-center justify-center">
+      <div class="content-container p-4 text-center">
+        <h1 class="text-4xl love-element">LoveTester</h1>
+        <div class="text-8xl mt-5 animate__heartBeat">❤️</div>
+        <p class="mt-4 content-p">
+          Type in two names and find out if they match each other
+        </p>
+        <h2 class="font-bold mt-4">1st Name</h2>
+        <form id="form">
+          <input
+            id="input-1"
+            type="text"
+            class="border border-[#94467d] rounded px-3 py-2 w-64 focus:outline-none focus:ring-2 focus:ring-[ #94467d]"
+          />
+          <div class="font-bold text-4xl mt-4 mb-2">+</div>
+          <h2 class="font-bold mt-2">2nd Name</h2>
+          <input
+            id="input-2"
+            type="text"
+            class="border border-[#94467d] rounded px-3 py-2 w-64 focus:outline-none focus:ring-2 focus:ring-[#94467d ]"
+          />
+          <div>
+            <button
+              class="text-white px-4 py-2 rounded btn focus:outline-none focus:ring-2 focus:ring-[#94467d] mt-5 mb-5"
+            >
+              START TEST
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div
+        id="result-section"
+        class="hidden h-screen flex flex-col items-center justify-center text-center ml-5"
+      >
+        <h1
+          id="result-heading"
+          class="text-5xl md:text-5xl text-pink-600 text-center"
+        ></h1>
+        <div id="emoji" class="text-8xl md:text-8xl my-6 sm:text-6xl"></div>
+        <p
+          id="result-text"
+          class="text-xl md:text-xl font-medium text-white"
+        ></p>
+
+        <button
+          id="try-again"
+          class="mt-6 bg-pink-500 text-white px-4 py-2 w-full sm:w-auto rounded focus:outline-none focus:ring-2 focus:ring-[#94467d]"
+        >
+          Try Again
+        </button>
+      </div>
+    </section>
+
+    <script src="love.js"></script>
+  </body>
+</html>
